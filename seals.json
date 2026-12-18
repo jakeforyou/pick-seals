@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "count": 397,
+ "count": 398,
  "picks": 276,
- "readings": 121,
- "head": "e3d51860b39aa22ad44a698a171aa1d89403d844b867e11cf9f826f8487dcd3b",
+ "readings": 122,
+ "head": "1115e2fdb02fb7edde6a5c3df53ebf57fe39187b8bc6e7f4eb081eec5f58d47b",
  "entries": [
   {
    "n": 1,
@@ -2386,6 +2386,12 @@
    "hash": "c5c4f3e76530922150e676ad7c66b260a1f7ff0f7d39200038ca81dfdf81aea5",
    "sealed_at": "2026-12-18T10:36:08-05:00",
    "link": "e3d51860b39aa22ad44a698a171aa1d89403d844b867e11cf9f826f8487dcd3b"
+  },
+  {
+   "n": 398,
+   "hash": "1ccc507ce5196b8ca5b68b62eba994ae692a1276197a2e834138de778550f659",
+   "sealed_at": "2026-12-18T10:51:11-05:00",
+   "link": "1115e2fdb02fb7edde6a5c3df53ebf57fe39187b8bc6e7f4eb081eec5f58d47b"
   }
  ]
 }
